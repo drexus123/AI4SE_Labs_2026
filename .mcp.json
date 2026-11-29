@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "local-word-counter": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "Week_08_Dissecting/Assignments/Task_7/word_counter_server.py"
+      ],
+      "tools": [
+        "count_words"
+      ]
+    }
+  }
+}
