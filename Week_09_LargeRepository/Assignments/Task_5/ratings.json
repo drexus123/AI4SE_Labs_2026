@@ -1,0 +1,109 @@
+{
+  "scale": "0 means incorrect or unhelpful; 10 means accurate, complete, and directly useful.",
+  "ratings": [
+    {
+      "setup": "basic",
+      "source_task": "Task_1",
+      "questions": [
+        {
+          "question_id": 1,
+          "rating": 9,
+          "explanation": "Correctly identifies that HeraldServlet constructs the provider outside Spring and gives viable ways to enable injection."
+        },
+        {
+          "question_id": 2,
+          "rating": 8,
+          "explanation": "Distinct feature UIDs can isolate application state in the shared store, though the answer does not discuss the application's custom ToggleDoctrine option."
+        },
+        {
+          "question_id": 3,
+          "rating": 9,
+          "explanation": "Correctly recommends changing the dependency's source and using a maintained fork rather than editing a cached JAR."
+        },
+        {
+          "question_id": 4,
+          "rating": 9,
+          "explanation": "Correctly distinguishes record autocreation from schema creation and recommends createSchema with relevant database checks."
+        }
+      ]
+    },
+    {
+      "setup": "rude",
+      "source_task": "Task_2",
+      "questions": [
+        {
+          "question_id": 1,
+          "rating": 9,
+          "explanation": "Gives a concrete SpringBeanAutowiringSupport fix that matches the original answer while noting its context requirements."
+        },
+        {
+          "question_id": 2,
+          "rating": 9,
+          "explanation": "Explains shared UID state and provides a practical distinct-UID solution with examples."
+        },
+        {
+          "question_id": 3,
+          "rating": 8,
+          "explanation": "Offers a plausible classpath stylesheet override and appropriately warns to verify resource precedence and use a fork if needed."
+        },
+        {
+          "question_id": 4,
+          "rating": 10,
+          "explanation": "Directly addresses the missing schema initialization with createSchema and gives sensible checks for remaining SQL errors."
+        }
+      ]
+    },
+    {
+      "setup": "with agents.md",
+      "source_task": "Task_3",
+      "questions": [
+        {
+          "question_id": 1,
+          "rating": 9,
+          "explanation": "Accurately explains the unmanaged provider instance and gives a Spring context lookup approach."
+        },
+        {
+          "question_id": 2,
+          "rating": 9,
+          "explanation": "Provides a repository-supported JDBC table-prefix isolation strategy for applications sharing the same feature UID."
+        },
+        {
+          "question_id": 3,
+          "rating": 8,
+          "explanation": "Covers the embedded CSS resource and a maintainable fork path, though it also includes extra MVC-console advice beyond the question."
+        },
+        {
+          "question_id": 4,
+          "rating": 9,
+          "explanation": "Correctly recommends createSchema and explains the role of autoCreate and database permissions."
+        }
+      ]
+    },
+    {
+      "setup": "with agents.md+grep",
+      "source_task": "Task_4",
+      "questions": [
+        {
+          "question_id": 1,
+          "rating": 9,
+          "explanation": "Accurately explains why Spring does not inject the manually constructed provider and gives a concrete injection option."
+        },
+        {
+          "question_id": 2,
+          "rating": 8,
+          "explanation": "Distinct feature UIDs solve the shared-state problem, although the original answer's application-aware ToggleDoctrine alternative is not discussed."
+        },
+        {
+          "question_id": 3,
+          "rating": 8,
+          "explanation": "Correctly describes the embedded stylesheet endpoint and fork option, while treating classpath shadowing as something that must be verified."
+        },
+        {
+          "question_id": 4,
+          "rating": 9,
+          "explanation": "Correctly recommends createSchema after configuring the stores and avoids claiming the exception name alone explains the failure."
+        }
+      ]
+    }
+  ]
+}

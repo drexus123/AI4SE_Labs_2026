@@ -1,0 +1,48 @@
+{
+  "created_by": {
+    "agent": "AI assistant using Copilot SDK in VS Code",
+    "model": "gpt-6-luna"
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "token_volume": {
+        "input_tokens in tousands": 182,
+        "output_tokens in tousands": 3,
+        "cached_tokens in tousands": 151,
+        "total_tokens in tousands": 185
+      },
+      "inference_time_s": 32
+    },
+    {
+      "question_id": 2,
+      "token_volume": {
+        "input_tokens in tousands": 337,
+        "output_tokens in tousands": 4,
+        "cached_tokens in tousands": 317,
+        "total_tokens in tousands": 341
+      },
+      "inference_time_s": 40
+    },
+    {
+      "question_id": 3,
+      "token_volume": {
+        "input_tokens in tousands": 564,
+        "output_tokens in tousands": 6,
+        "cached_tokens in tousands": 535,
+        "total_tokens in tousands": 570
+      },
+      "inference_time_s": 55
+    },
+    {
+      "question_id": 4,
+      "token_volume": {
+        "input_tokens in tousands": 527,
+        "output_tokens in tousands": 5,
+        "cached_tokens in tousands": 514,
+        "total_tokens in tousands": 532
+      },
+      "inference_time_s": 40
+    }
+  ]
+}
