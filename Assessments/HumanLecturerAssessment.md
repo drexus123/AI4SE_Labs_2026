@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: cool that the skill sped up your process - that is the point of skills mostly, to ease yourself from having to explain a repeating task in detail every time; the missed details can be fixed by refining the skill; cool that you endorse the skill experience (or so I read it); the skill is detailed in the process yet concise in details, nice; review and revise + completion checklist are nice features of it; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 3b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI commands are the most reasonable option here, so nice
+
+## Task 2
+- Awarded: 0.5b
+- Commentary: for code files, AST-aware chunking would have been more fitting; good that you augment line splitting with partial chunk overlap; great that you explicitly consider also other files than .py ones while ommiting build artifacts and such; there is a tradeoff when using whitelist of extensions - you might lose important files in a different repository, however, this also partially works as a safeguard - you know exactly what files you are processing and can set safety measurements accordingly 
+
+## Task 3
+- Awarded: 1b
+- Commentary: TF-IDF is okay for embedding; and embedding model (even a small one) would have been interesting; same for vector database for vector storage over plain JSON
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine for vector similarity is the default, but usually also the best, so nice; cool that you acknowledge the potential shortcomings and extensions of the aproach
+
+## Task 5
+- Awarded: 0.5b
+- Commentary: the report could have investigated where the failures or errors occur a bit
+
+## Bonus 1
+- Awarded: 0b
+- Commentary: nothing submitted
