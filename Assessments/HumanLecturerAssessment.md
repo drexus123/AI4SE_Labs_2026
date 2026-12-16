@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 0b
 - Commentary: nothing submitted
+
+# Week 08 Dissecting
+- Awarded: 6b out of 5b
+- Commentary: task 8 - cool that you're careful about verification of how the inference process actually went - you can verify new features like this by making a 'crazy' rule that leads to an outcome that would not have happened otherwise - and once you see that it gets applied, you can develop your regular, specialized artifact (be it a rule, skill, or anything else); task 10 - for cross-checking the answers, you could speed up the process by spawning sub-agents and comparing their output - provided that with you harness, you can achieve agent diversity similar to what you achieve by using multiple tools
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.5b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.5b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 1b
